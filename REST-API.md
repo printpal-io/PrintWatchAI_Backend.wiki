@@ -1,6 +1,6 @@
 
 ## REST API
-The PrintWatch AI plugin provides a REST API for the DWC to interact with. 
+The PrintWatch AI plugin provides a REST API for the DWC to interact with. This API can be used to create a frontend component for any 3D printing system like Klipper, Duet, etc.
 
 ***
 
